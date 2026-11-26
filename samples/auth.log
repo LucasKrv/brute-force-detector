@@ -1,0 +1,40 @@
+Nov 26 08:01:12 prod-web-01 CRON[18012]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 26 08:01:13 prod-web-01 CRON[18012]: pam_unix(cron:session): session closed for user root
+Nov 26 08:05:44 prod-web-01 sshd[18105]: Accepted publickey for lucas from 10.0.0.15 port 51204 ssh2: ED25519 SHA256:9xK8m2vP0qR4sT6uV8wX0yZ2aB4cD6eF8gH0iJ2kL4m
+Nov 26 08:05:44 prod-web-01 sshd[18105]: pam_unix(sshd:session): session opened for user lucas(uid=1000) by (uid=0)
+Nov 26 08:12:03 prod-web-01 sudo:    lucas : TTY=pts/0 ; PWD=/home/lucas ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Nov 26 08:15:19 prod-web-01 sshd[18210]: Failed password for deploy from 10.0.0.22 port 49812 ssh2
+Nov 26 08:15:24 prod-web-01 sshd[18210]: Accepted password for deploy from 10.0.0.22 port 49812 ssh2
+Nov 26 08:15:24 prod-web-01 sshd[18210]: pam_unix(sshd:session): session opened for user deploy(uid=1001) by (uid=0)
+Nov 26 08:22:01 prod-web-01 sshd[18301]: Failed password for root from 185.220.101.42 port 44102 ssh2
+Nov 26 08:22:03 prod-web-01 sshd[18301]: Failed password for root from 185.220.101.42 port 44102 ssh2
+Nov 26 08:22:05 prod-web-01 sshd[18301]: Failed password for root from 185.220.101.42 port 44102 ssh2
+Nov 26 08:22:07 prod-web-01 sshd[18304]: Failed password for root from 185.220.101.42 port 44118 ssh2
+Nov 26 08:22:09 prod-web-01 sshd[18304]: Failed password for root from 185.220.101.42 port 44118 ssh2
+Nov 26 08:22:11 prod-web-01 sshd[18304]: Failed password for root from 185.220.101.42 port 44118 ssh2
+Nov 26 08:22:13 prod-web-01 sshd[18309]: Failed password for root from 185.220.101.42 port 44130 ssh2
+Nov 26 08:22:15 prod-web-01 sshd[18309]: Failed password for root from 185.220.101.42 port 44130 ssh2
+Nov 26 08:22:17 prod-web-01 sshd[18309]: Failed password for root from 185.220.101.42 port 44130 ssh2
+Nov 26 08:22:19 prod-web-01 sshd[18315]: Failed password for root from 185.220.101.42 port 44145 ssh2
+Nov 26 08:22:21 prod-web-01 sshd[18315]: Failed password for root from 185.220.101.42 port 44145 ssh2
+Nov 26 08:22:23 prod-web-01 sshd[18315]: Failed password for root from 185.220.101.42 port 44145 ssh2
+Nov 26 08:22:24 prod-web-01 sshd[18315]: Connection closed by authenticating user root 185.220.101.42 port 44145 [preauth]
+Nov 26 08:30:10 prod-web-01 sshd[18402]: Invalid user admin from 91.240.118.172 port 55210
+Nov 26 08:30:11 prod-web-01 sshd[18402]: Failed password for invalid user admin from 91.240.118.172 port 55210 ssh2
+Nov 26 08:31:45 prod-web-01 sshd[18419]: Failed password for ubuntu from 91.240.118.172 port 55391 ssh2
+Nov 26 08:33:12 prod-web-01 sshd[18433]: Failed password for deploy from 91.240.118.172 port 55504 ssh2
+Nov 26 08:34:50 prod-web-01 sshd[18451]: Failed password for invalid user postgres from 91.240.118.172 port 55718 ssh2
+Nov 26 08:35:02 prod-web-01 systemd-logind[812]: New session 412 of user lucas.
+Nov 26 08:40:04 prod-web-01 sshd[18501]: Failed password for invalid user oracle from 45.155.205.99 port 38101 ssh2
+Nov 26 08:40:06 prod-web-01 sshd[18501]: Failed password for invalid user oracle from 45.155.205.99 port 38101 ssh2
+Nov 26 08:40:09 prod-web-01 sshd[18505]: Failed password for invalid user jenkins from 45.155.205.99 port 38114 ssh2
+Nov 26 08:40:11 prod-web-01 sshd[18505]: Failed password for invalid user jenkins from 45.155.205.99 port 38114 ssh2
+Nov 26 08:40:14 prod-web-01 sshd[18510]: Failed password for invalid user git from 45.155.205.99 port 38129 ssh2
+Nov 26 08:40:16 prod-web-01 sshd[18510]: Failed password for invalid user git from 45.155.205.99 port 38129 ssh2
+Nov 26 08:40:19 prod-web-01 sshd[18516]: Failed password for invalid user backup from 45.155.205.99 port 38142 ssh2
+Nov 26 08:40:21 prod-web-01 sshd[18516]: Failed password for invalid user backup from 45.155.205.99 port 38142 ssh2
+Nov 26 08:40:25 prod-web-01 sshd[18522]: Failed password for root from 45.155.205.99 port 38155 ssh2
+Nov 26 08:40:27 prod-web-01 sshd[18522]: Failed password for root from 45.155.205.99 port 38155 ssh2
+Nov 26 08:45:11 prod-web-01 sshd[18602]: Failed password for invalid user test from 103.145.12.88 port 60120 ssh2
+Nov 26 08:45:14 prod-web-01 sshd[18602]: Failed password for invalid user test from 103.145.12.88 port 60120 ssh2
+Nov 26 08:48:00 prod-web-01 sshd[18105]: pam_unix(sshd:session): session closed for user lucas
